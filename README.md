@@ -1,5 +1,7 @@
 # 🧦 Socksy
 
+**[Попробовать демо](https://mainstarkov.github.io/socksy/)**
+
 Демонстрационная витрина магазина носков с каталогом, корзиной и выбором доставки.
 
 [Открыть демо](https://mainstarkov.github.io/socksy/)
